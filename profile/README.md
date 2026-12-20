@@ -9,13 +9,6 @@
 
 <p align="center"><strong>A non-profit organization responsible for developing Pill — a modern, free and blazingly fast game engine.</strong></p>
 
-<p align="center">
-  <a href="#about-pillware"><img src="https://img.shields.io/badge/Non--profit%20organization-FF4444?style=for-the-badge" alt="Non-profit organization"></a>
-  <a href="https://pillengine.org"><img src="https://img.shields.io/badge/Website-pillengine.org-0A0A0A?style=for-the-badge" alt="Website"></a>
-  <a href="https://docs.pillengine.org"><img src="https://img.shields.io/badge/Docs-docs.pillengine.org-0A0A0A?style=for-the-badge" alt="Documentation"></a>
-  <a href="https://discord.gg/VUKNQrctms"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-</p>
-
 ---
 
 ## About Pillware
