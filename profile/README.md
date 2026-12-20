@@ -9,8 +9,6 @@
 
 <p align="center"><strong>A non-profit organization responsible for developing Pill — a modern, free and blazingly fast game engine.</strong></p>
 
----
-
 ## About Pillware
 
 **Pillware is a non-profit organization responsible for developing [Pill](https://github.com/Pillware/Pill).**
